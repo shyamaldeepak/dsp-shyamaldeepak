@@ -7,4 +7,3 @@ joblib
 flake8
 openpyxl
 pyarrow
-jupyter
